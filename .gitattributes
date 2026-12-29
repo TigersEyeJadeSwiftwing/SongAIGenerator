@@ -1,0 +1,6 @@
+# Batch files and the text files that ship with the app use Windows line
+# endings (CRLF).  Windows "cmd" can fail on batch files that use only LF.
+# These rules keep CRLF in ZIP downloads from GitHub and in checkouts on
+# Windows, while the files stored in Git use LF.
+*.bat text eol=crlf
+*.txt text eol=crlf
