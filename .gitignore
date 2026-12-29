@@ -1,0 +1,29 @@
+# Python and local setup files
+__pycache__/
+*.py[cod]
+.venv/
+python/
+
+# Engine and model files (made by SETUP.bat and SETUP_CUDA.bat)
+runtime/
+cuda_runtime/
+cuda_downloads/
+models/
+*.gguf
+
+# Songs, logs, and saved settings (made at run time)
+songs/
+music3.log
+music3.old.log
+music3_settings.json
+music3_speed.json
+
+# Downloaded archives and temporary files
+*.zip
+*.part
+*.7z.*
+
+# Audio files and audio work
+*.wav
+*.mp3
+AudioWork/
