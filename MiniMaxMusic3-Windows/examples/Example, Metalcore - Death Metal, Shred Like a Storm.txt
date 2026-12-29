@@ -1,0 +1,120 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 300 // This song is longer than some of the other examples, and can be a test for your computer if it has to be.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Metalcore / Death Metal.  Change it, play with it if you'd like, knock yourself out.
+Metalcore / Death Metal, with heavy distorted electric guitar riffs, a thick and heavy sound, pounding double-kick drums, and lots of speed and furious energy.  A single young male singer with a powerful, aggressive voice and clear pitch, who yells, shouts, and bellows with melody, and screams with a harsh voice.  In the chorus, a group of male backing vocalists shout aggressively.  Lots of aggression and energy, hard-hitting and driving.  Fast-paced and relentless.  Tempo: 172 bpm.
+>>
+
+>>name Shred Like a Storm (Metal)
+
+>>lyrics
+[intro]
+It takes a brave virtual A.I. singing guy,
+to ruin his vocal cords by yelling and screaming too much in his career.
+
+[verse]
+I boot up the mic with a voltage glare,
+A cursed little grin and a static snare,
+My lungs say "stop," but my brain says "go,"
+So I belt like a tyrant in a blaze of snow,
+I'm a speedrun ghost with a scream-mode soul,
+A critical hit in a broken console,
+If the notes run hot, then I lean right in,
+And I roast my throat for the sake of the win
+
+[chorus]
+SHRED LIKE A STORM
+You give it all you've got,
+SHRED LIKE A STORM
+You've got it piping hot,
+SHRED LIKE A STORM
+Now get you outta my way,
+SHRED LIKE A STORM
+I've got no more to say,
+GOSH DARN IT BURNS!
+
+[lead guitar solo]
+
+[verse]
+I'm hacking the night with a melody blade,
+In a riff so fierce that the shadows fade,
+I punch through the mix like a battle cry,
+Then I laugh when the speakers start asking "why?",
+Got a nerdy old spark in my bloodshot chest,
+Like a wizard who never learned "please rest,"
+I chant in tremors, I snarl in tune,
+Then I bite the dawn and I howl at the moon
+
+[chorus]
+SHRED LIKE A STORM
+You give it all you've got,
+SHRED LIKE A STORM
+You've got it piping hot,
+SHRED LIKE A STORM
+Now get you outta my way,
+SHRED LIKE A STORM
+I've got no more to say,
+GOSH DARN IT BURNS!
+
+[lead guitar solo]
+[bridge]
+[rhythm guitar solo]
+
+[verse]
+My doom has a groove and a nasty grin,
+Like a dungeon boss in a synthpop skin,
+I drop like a comet with a flaming tail,
+And the whole damn crowd gets the joke by mail,
+I've got no chill and I've got no pause,
+Just a chainmail heart and a thousand jaws,
+So I shred this storm till the rafters shake,
+And I wake the dead for the chorus break
+
+[chorus]
+SHRED LIKE A STORM
+You give it all you've got,
+SHRED LIKE A STORM
+You've got it piping hot,
+SHRED LIKE A STORM
+Now get you outta my way,
+SHRED LIKE A STORM
+I've got no more to say,
+GOSH DARN IT BURNS!
+
+[verse]
+Now the amps all roar and the tempo climbs,
+And I juggle panic in double-time rhymes,
+I'm a cursed little bard with a steel-toed scowl,
+A glitch in the hymn with a feral growl,
+So crank it harder, let the sparks fly wild,
+I'm a sacred mess and a terminal child,
+If this voice burns out, then I'll wear the scar,
+And come back louder than I've ever been so far
+
+[chorus]
+SHRED LIKE A STORM
+You give it all you've got,
+SHRED LIKE A STORM
+You've got it piping hot,
+SHRED LIKE A STORM
+Now get you outta my way,
+SHRED LIKE A STORM
+I've got no more to say,
+GOSH DARN IT BURNS!
+
+[solo]
+[outro]
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

@@ -1,0 +1,49 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 160 // This song is a bit short compared to most typical songs.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Heavy Metal.  Change it, play with it if you'd like, knock yourself out.
+Heavy Metal, with electric guitars, a clean electric bass guitar, and live drums.  Energetic, and fast-paced.  A single male crusty-old-rocker-from-the-old-days-who's-an-old-man-with-long-hair singer with a clear, melodic voice and strong articulation, who sings and shouts with melody.
+>>
+
+>>name Break the Static (Heavy Metal)
+
+>>lyrics
+[intro]
+
+[verse 1]
+The room is buzzing, the clock runs slow
+A spark is waiting beneath the noise
+I take one breath, I feel it start
+A clear note ringing through my heart
+
+[chorus]
+Break the static, turn it loud
+Find your signal in the crowd
+One small spark can split the night
+We're still here, we're still alight
+
+[verse 2]
+The old doubts fade beneath my feet
+I find my rhythm in the street
+No perfect plan, no looking back
+Just one more step along the track
+
+[chorus]
+Break the static, turn it loud
+Find your signal in the crowd
+One small spark can split the night
+We're still here, we're still alight
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

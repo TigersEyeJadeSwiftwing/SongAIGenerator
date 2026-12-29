@@ -1,0 +1,151 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 300 // This piece uses the longest length the app can ask for, 5 minutes.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>> // This piece is inspired by the sound of the opening-credit music of old sword-and-sorcery films, such as the 1982 film "Conan the Barbarian" (score by Basil Poledouris).  No tempo or key is set here, so the model picks them for each seed.  Change it, play with it if you'd like, knock yourself out.
+>>style
+Cinematic Orchestral, with a full symphony orchestra: low strings, violins, violas, cellos, contrabasses, a huge section of French horns, trumpets, trombones, tuba, timpani drums, bass drums, and cymbals.  A large choir of sopranos, altos, tenors, and basses sings wordless operatic "Ahhh" and "Ohhh" harmonies and deep, chant-like syllables, with no lead singer.  Epic, ancient, solemn, heroic, somber, menacing, and powerful, with a slow build to a massive climax and a quiet, fading end.  Wide, natural cinematic recording with a deep, resonant reverb.
+>>
+
+>>name The Ancient Oath (Classical Orchestra and Choir)
+
+>> // The choir has wordless sounds and a few original Latin-style words.  These are not lyrics from any film.  The Latin-style lines mean: "Ignis aeternus" = eternal fire, "Umbra et gloria" = shadow and glory, "Sanguis et ferrum" = blood and iron, "Rex in aeternum" = king forever.
+>>lyrics
+[intro]
+
+[instrumental]
+
+[verse]
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ahhh, ahhh, ahhh
+
+[pre-chorus]
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh
+
+[chorus]
+Ignis aeternus, ignis aeternus,
+Ahhh, ahhh, ahhh,
+Umbra et gloria, umbra et gloria,
+Ohhh, ohhh, ohhh,
+Sanguis et ferrum, sanguis et ferrum,
+Ahhh, ahhh, ahhh,
+Rex in aeternum, rex in aeternum,
+Ohhh, ohhh, ohhh
+
+[instrumental]
+
+[verse]
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ahhh, ahhh, ahhh
+
+[pre-chorus]
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh
+
+[chorus]
+Ignis aeternus, ignis aeternus,
+Ahhh, ahhh, ahhh,
+Umbra et gloria, umbra et gloria,
+Ohhh, ohhh, ohhh,
+Sanguis et ferrum, sanguis et ferrum,
+Ahhh, ahhh, ahhh,
+Rex in aeternum, rex in aeternum,
+Ohhh, ohhh, ohhh
+
+[solo]
+
+[bridge]
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh
+
+[verse]
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ahhh, ahhh, ahhh
+
+[pre-chorus]
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh
+
+[chorus]
+Ignis aeternus, ignis aeternus,
+Ahhh, ahhh, ahhh,
+Umbra et gloria, umbra et gloria,
+Ohhh, ohhh, ohhh,
+Sanguis et ferrum, sanguis et ferrum,
+Ahhh, ahhh, ahhh,
+Rex in aeternum, rex in aeternum,
+Ohhh, ohhh, ohhh
+
+[solo]
+
+[bridge]
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh
+
+[pre-chorus]
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh
+
+[chorus]
+Ignis aeternus, ignis aeternus,
+Ahhh, ahhh, ahhh,
+Umbra et gloria, umbra et gloria,
+Ohhh, ohhh, ohhh,
+Sanguis et ferrum, sanguis et ferrum,
+Ahhh, ahhh, ahhh,
+Rex in aeternum, rex in aeternum,
+Ohhh, ohhh, ohhh
+
+[chorus]
+Ignis aeternus, ignis aeternus,
+Ahhh, ahhh, ahhh,
+Umbra et gloria, umbra et gloria,
+Ohhh, ohhh, ohhh,
+Sanguis et ferrum, sanguis et ferrum,
+Ahhh, ahhh, ahhh,
+Rex in aeternum, rex in aeternum,
+Ohhh, ohhh, ohhh
+
+[outro]
+Ahhh, ahhh, ahhh,
+Ohhh, ohhh, ohhh,
+Ahhh, ahhh, ahhh,
+Ahhh
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

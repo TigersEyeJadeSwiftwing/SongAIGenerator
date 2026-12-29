@@ -1,0 +1,51 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 90 // This song is rather short, so this should be more than long enough for a maximum length.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Arena Rock (1980s rock).  Change it, play with it if you'd like, knock yourself out.
+Arena Rock, with electric guitars, a bright synth, a clean electric bass guitar, and live drums.  Upbeat, joyful, anthemic, and energetic.  A single young male singer with a clear, melodic voice and strong articulation, who sings and shouts with melody.  Fast-paced and full of energy.  Tempo: 150 bpm.
+>>
+
+>>name Happy Birthday (80s Rock)
+
+>>lyrics
+[intro]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday dear friend,
+Happy birthday to you
+
+[chorus]
+HECK YEAH!
+
+[lead guitar solo]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday have a blast,
+Happy birthday to you
+
+[chorus]
+HECK YEAH!
+
+[guitar solo]
+
+HAPPY BIRTHDAY HAVE A BLAST!
+
+[outro]
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

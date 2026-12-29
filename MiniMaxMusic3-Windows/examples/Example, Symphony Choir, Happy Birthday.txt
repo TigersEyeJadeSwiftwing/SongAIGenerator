@@ -1,0 +1,45 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 90 // This song is rather short, so this should be more than long enough for a maximum length.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Symphony orchestra and choir.  Change it, play with it if you'd like, knock yourself out.
+Cinematic Orchestral, with a full symphony orchestra, strings, brass, and timpani drums.  Upbeat, joyful, anthemic, and triumphant, with lots of energy.  A large choir of singers, who sing with the orchestra in harmony.  Tempo: 150 bpm.  Key: D major.
+>>
+
+>>name Happy Birthday (Classical Orchestra and Choir)
+
+>>lyrics
+[intro]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday dear friend,
+Happy birthday to you
+
+[bridge]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday have a blast,
+Happy birthday to you
+
+[bridge]
+
+HAPPY BIRTHDAY HAVE A BLAST!
+
+[outro]
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

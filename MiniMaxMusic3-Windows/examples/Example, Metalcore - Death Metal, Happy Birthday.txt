@@ -1,0 +1,51 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 90 // This song is rather short, so this should be more than long enough for a maximum length.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Metalcore / Death Metal.  Change it, play with it if you'd like, knock yourself out.
+Metalcore / Death Metal, with heavy distorted electric guitar riffs, a thick and heavy sound, pounding double-kick drums, and lots of speed and bloodthirsty energy.  A single young male singer with a powerful, aggressive voice and clear pitch, who yells, shouts, and bellows with melody.  Lots of aggression and energy, hard-hitting and driving.  Fast-paced and relentless.  Tempo: 168 bpm.
+>>
+
+>>name Happy Birthday (Metal)
+
+>>lyrics
+[intro]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday dear friend,
+Happy birthday to you
+
+[chorus]
+HELL YEAH!
+
+[lead guitar solo]
+
+[verse]
+Happy birthday to you,
+Happy birthday to you,
+Happy birthday have a blast,
+Happy birthday to you
+
+[chorus]
+HELL YEAH!
+
+[lead guitar solo]
+
+HAPPY BIRTHDAY HAVE A BLAST!
+
+[outro]
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.

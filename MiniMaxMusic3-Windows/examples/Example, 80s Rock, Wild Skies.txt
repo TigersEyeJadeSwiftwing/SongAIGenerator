@@ -1,0 +1,88 @@
+>> // Example batch file.
+
+>> // This is an example of a command, and this one is empty.  So is the next one, which doesn't have a comment.
+>>
+>> // Feel free to base something off of this file, play with it, and so on.  It should load and run in the batch text file feature of the program.
+
+>>length 300 // This song can be longer than some of the others.
+>>steps 40 // The default is 30, 40 should make it very well-polished for a good demonstration.
+>>threads default // This will make the program use the number of threads it detects support for.
+>>strength 2.0 // This is the default for the program.  Lower it to make sticking to parameters more loose.
+
+>>style // Arena Rock (1980s rock).  No tempo or key is set here, so the model picks them for each seed.  Change it, play with it if you'd like, knock yourself out.
+Arena Rock, with electric guitars, a bright synth, a clean electric bass guitar, and live drums.  Upbeat, joyful, anthemic, and energetic.  A single young male singer with a clear, melodic voice and strong articulation, who sings and shouts with melody.  Fast-paced and full of energy.
+>>
+
+>>name Wild Skies (80s Rock)
+
+>>lyrics
+[intro]
+
+[verse 1]
+Streetlights flicker on the avenue
+A summer storm is rolling into view
+We've got a map with no marked roads
+And a radio that only plays our hopes
+
+[pre-chorus]
+The night is wide, the wheels are warm
+We're chasing silver through the storm
+
+[chorus]
+Run to the horizon, run into the light
+Hearts like thunder, burning through the night
+No road can hold us, no dream too far
+We're going where the wild skies are
+
+[verse 2]
+The old town sleeps beneath the neon glow
+While distant mountains catch the afterglow
+A paper moon hangs over the dashboard
+We sing along and ask for nothing more
+
+[pre-chorus]
+The night is wide, the wheels are warm
+We're chasing silver through the storm
+
+[chorus]
+Run to the horizon, run into the light
+Hearts like thunder, burning through the night
+No road can hold us, no dream too far
+We're going where the wild skies are
+
+[guitar solo]
+
+[bridge]
+If morning finds us miles from home
+We'll greet the day beneath the open sky
+The miles behind us turn to gold
+The best is waiting just beyond our eyes
+
+[verse 3]
+The clouds roll back, the first rays break
+A new day shining on the road we take
+We raise our hands to the waking sun
+The journey's just begun
+
+[pre-chorus]
+The night is gone, the wheels still turn
+We've got a thousand skies to learn
+
+[chorus]
+Run to the horizon, run into the light
+Hearts like thunder, burning through the night
+No road can hold us, no dream too far
+We're going where the wild skies are
+
+[post-chorus]
+Where the wild skies are
+Where the wild skies are
+
+[outro]
+We're going where the wild skies are
+>>
+
+>>seed random
+>>generate
+
+>> // If you want you can end a file with ">>quit" followed by notes and any scratchpad ideas, commands, etc. that will be ignored by the program.
